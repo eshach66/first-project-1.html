@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pathology Services - MedLab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align:center;">Pathology Services</h1>
+
+<div class="container">
+
+  <h2>Pathology Tests & Prices</h2>
+
+  <table border="1" cellpadding="10" width="100%">
+    <tr>
+      <th>Test Name</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Urine Complete Exam</td>
+      <td>Rs. 600</td>
+    </tr>
+    <tr>
+      <td>Stool Examination</td>
+      <td>Rs. 700</td>
+    </tr>
+    <tr>
+      <td>Biopsy</td>
+      <td>Rs. 6000</td>
+    </tr>
+    <tr>
+      <td>Hormone Profile</td>
+      <td>Rs. 5000</td>
+    </tr>
+  </table>
+
+  <h2>Book Appointment</h2>
+
+  <form action="https://formsubmit.co/eshaa0756@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="hidden" name="Test Category" value="Pathology Appointment">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <select name="SelectedPathTest" required>
+      <option value="">Select Pathology Test</option>
+      <option>Urine Test - Rs. 600</option>
+      <option>Stool Test - Rs. 700</option>
+      <option>Biopsy - Rs. 6000</option>
+      <option>Hormone Profile - Rs. 5000</option>
+    </select>
+
+    <button type="submit">Book Appointment</button>
+  </form>
+
+</div>
+
+</body>
+</html>

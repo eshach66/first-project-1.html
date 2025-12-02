@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COVID Testing - MedLab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align:center;">COVID-19 Testing</h1>
+
+<div class="container">
+
+  <h2>COVID Tests & Prices</h2>
+
+  <table border="1" cellpadding="10" width="100%">
+    <tr>
+      <th>Test</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>RT-PCR Test</td>
+      <td>Rs. 4500</td>
+    </tr>
+    <tr>
+      <td>Rapid Antigen Test</td>
+      <td>Rs. 1500</td>
+    </tr>
+    <tr>
+      <td>COVID Antibody (IgG)</td>
+      <td>Rs. 2000</td>
+    </tr>
+  </table>
+
+  <h2>Book Appointment</h2>
+
+  <form action="https://formsubmit.co/eshaa0756@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="Test Category" value="COVID Test Appointment">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <select name="SelectedCovidTest" required>
+      <option value="">Select COVID Test</option>
+      <option>RT-PCR - Rs. 4500</option>
+      <option>Rapid Antigen - Rs. 1500</option>
+      <option>Antibody IgG - Rs. 2000</option>
+    </select>
+
+    <button type="submit">Book Appointment</button>
+  </form>
+
+</div>
+
+</body>
+</html>

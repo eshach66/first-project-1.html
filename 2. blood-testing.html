@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Testing - MedLab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align:center;">Blood Testing Services</h1>
+
+<div class="container">
+
+  <h2>Available Blood Tests</h2>
+
+  <table border="1" cellpadding="10" width="100%">
+    <tr>
+      <th>Test Name</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Complete Blood Count (CBC)</td>
+      <td>Rs. 1200</td>
+    </tr>
+    <tr>
+      <td>Blood Sugar (Fasting)</td>
+      <td>Rs. 500</td>
+    </tr>
+    <tr>
+      <td>Liver Function Test (LFT)</td>
+      <td>Rs. 2200</td>
+    </tr>
+    <tr>
+      <td>Kidney Function Test (KFT)</td>
+      <td>Rs. 2500</td>
+    </tr>
+    <tr>
+      <td>Blood Group Typing</td>
+      <td>Rs. 300</td>
+    </tr>
+  </table>
+
+  <h2>Book Appointment</h2>
+
+  <form action="https://formsubmit.co/eshaa0756@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="hidden" name="Test Category" value="Blood Test Appointment">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <select name="SelectedBloodTest" required>
+      <option value="">Select Test</option>
+      <option>CBC - Rs. 1200</option>
+      <option>Blood Sugar - Rs. 500</option>
+      <option>LFT - Rs. 2200</option>
+      <option>KFT - Rs. 2500</option>
+      <option>Blood Group - Rs. 300</option>
+    </select>
+
+    <button type="submit">Book Appointment</button>
+  </form>
+
+</div>
+
+</body>
+</html>
+

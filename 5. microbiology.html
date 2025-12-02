@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microbiology Testing - MedLab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align:center;">Microbiology Testing Services</h1>
+
+<div class="container">
+
+  <h2>Available Microbiology Tests</h2>
+
+  <table border="1" cellpadding="10" width="100%">
+    <tr>
+      <th>Test Name</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Urine Culture</td>
+      <td>Rs. 800</td>
+    </tr>
+    <tr>
+      <td>Blood Culture</td>
+      <td>Rs. 1200</td>
+    </tr>
+    <tr>
+      <td>Throat & Swab Culture</td>
+      <td>Rs. 700</td>
+    </tr>
+    <tr>
+      <td>Stool Analysis</td>
+      <td>Rs. 600</td>
+    </tr>
+    <tr>
+      <td>Fungal Culture</td>
+      <td>Rs. 1000</td>
+    </tr>
+  </table>
+
+  <h2>Book Appointment</h2>
+
+  <form action="https://formsubmit.co/eshaa0756@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="hidden" name="Test Category" value="Microbiology Appointment">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <select name="SelectedMicroTest" required>
+      <option value="">Select Test</option>
+      <option>Urine Culture - Rs. 800</option>
+      <option>Blood Culture - Rs. 1200</option>
+      <option>Throat & Swab Culture - Rs. 700</option>
+      <option>Stool Analysis - Rs. 600</option>
+      <option>Fungal Culture - Rs. 1000</option>
+    </select>
+
+    <button type="submit">Book Appointment</button>
+  </form>
+
+</div>
+
+</body>
+</html>
